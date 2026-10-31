@@ -17,100 +17,101 @@ os.environ["SDL_AUDIODRIVER"] = "dummy"
 
 STUDENT_ACTS = [
     # --------------------------------------------------------------------------
-    # ACT I: COASTAL LANDFALL (Sphacteria Island, 425 BCE)
+    # ACT I: Pixel Quest: Victorian London (1837 to 1901)
     # --------------------------------------------------------------------------
     {
-        "act_num": 1,
-        "title": "Act I: Coastal Landfall",
+         "act_num": 1,
+        "title": "Act I:  THE COAL FACTORY",
         "intro": [
-            "Midnight along the rocky shoreline of Sphacteria.",
-            "You are Kassandra, an Athenian runner dispatched by General Demosthenes.",
-            "Spartan sentries (*) patrol the coastline with bronze shields and spears.",
-            "MISSION: Sneak through brush (~) or strike sentries (press F to attack),",
-            "secure the Shore Defense Map ($), and reach the gateway pass (E)!"
+            "You are in a coal factory and you live their from the age of 10 until you turn 15.",
+            "You are Slave number 4, a worker in the coal factory aged 11, no one likes you because you disobey the scout and get everyone in trouble.",
+            "You want to escape (E) but to do this you need to get the help of your friends to steal the key from the scout.",
+            "MISSION: get close enough to the scout to be able to steal the key and hide it in your pocket!You have 5 hearts. Hint: not all scouts have the key."
         ],
         "outro": [
-            "SHORE DEFENSES SECURED!",
-            "You retrieved the Spartan tactical map without raising an alarm.",
-            "Ascend the steep mountain paths toward the fortress redoubt..."
+            "KEY SECURED!",
+            "You retrieved the key from the scout without getting caught.",
+            "Now you must fight the scout at midnight to escape..."
         ],
         "map": """
 #####################################################################################
-#                                                                                  E#
-#====                                              =======                      ====#
-#                 $                                          *                      #
-#              =======                                    =======                   #
-#                                  *                                                #
-#                                =====                                              #
-#      ~~~         xxxxx                      ~~~          xxxxxxx                  #
-#@   =======       =====                    =======        =======                  #
+#     *                     *                            *   ~ E                    #
+#   ====                   ==                           ==========        == xx === #
+#                ~ $ ~                ==          ======     *               ==     #
+#              =======                         ==  =      =======         ==        #
+#            ==          ==        *         ==      ==              ==             #
+#        ==                      =====     =                                        #
+#    @ ~~~        xxxxx                  =   ~~~          xxxxxx                    #
+#   =======       =====                    =======        =======                   #
 #####################################################################################
 """
     },
 
-    # --------------------------------------------------------------------------
-    # ACT II: THE TEMPLE REDOUBT (Mountain Stronghold)
+    #     # --------------------------------------------------------------------------
+    # ACT II:  The Escape
     # --------------------------------------------------------------------------
     {
         "act_num": 2,
-        "title": "Act II: Temple Redoubt",
+        "title": "Act II: The Escape",
         "intro": [
-            "The Mountain Acropolis — A fortified Spartan bastion.",
-            "Hoplite sentries maintain strict patrol vigilance across the ruined temple.",
-            "MISSION: Scale the colonnades, strike or bypass sentries, recover the",
-            "Spartan Scytale rod ($), and descend to the harbor (E)!"
+            "You have the keys in your pocket and all your friends are on board.",
+            "You must fight the scout guarding the door at midnight to escape.",
+            "Mission: Fight the scout and escape!"
         ],
         "outro": [
-            "SCYTALE SECURED!",
-            "You slipped past the guard line and secured the encoded wooden rod.",
-            "Hurry to the harbor docks before the Spartan fleet cuts off your escape!"
+            "Scout defeated!",
+            "You have escaped and is now outside.",
+            "Hurry to the closest village and find your family!"
         ],
         "map": """
 ###############################################################################################
-#                                                                                            E#
-#                                                                                         ====#
-#        *                             *                            $                         #
-#     =======                       =======                       =====                       #
-#                ===                                *                                         #
-#                                                 =====                                       #
-#                        *                                                                    #
-#                      =====                                          *                       #
-#@   ~~~     xxxxxxxx           ~~~          xxxxxxxxxx             =====              ~~~    #
+#                                                                                      x E    #
+#                                                                                     ====    #
+#        *                             *                            $ x   ==        ==        #
+#     =======                       =======                x       =====     ======           #
+#                ===                                    ======= ===                           #
+#                                       ===   ==  =====                   ===                 #
+#                        *    =  ====                   ==  x        ===                      #
+#                      =====                           === ===    *                           #
+# @   ~~~           xx           ~~~             xx ==            =====              ~~~      #
 ###############################################################################################
 """
     },
 
     # --------------------------------------------------------------------------
-    # ACT III: THE HARBOR EXTRACTION (Bay of Pylos)
+    # ACT III: Finding A Village and Your Family
     # --------------------------------------------------------------------------
     {
         "act_num": 3,
-        "title": "Act III: Harbor Extraction",
+     "title": "Act III: Finding A Village and Your Family",
         "intro": [
-            "Bay of Pylos — Dawn approaches over the Aegean Sea.",
-            "The Spartan garrison is on high alert searching for the infiltrator.",
-            "MISSION: Navigate the seawall, ignite the Signal Torch ($),",
-            "and board the waiting Athenian trireme flagship (E)!"
+            "Follow the signs around the factory to find a village and ask them about your family.",
+            "Dawn approaches. You must arrive before it becomes completely dark.",
+            "Mission: Find a village",
+            "and find your family!"
         ],
         "outro": [
-            "CAMPAIGN COMPLETE! ATHENS PREVAILS!",
-            "You boarded the trireme under covering archer fire with the cipher intact.",
-            "HISTORICAL RECORD: The Athenian triumph at Sphacteria in 425 BCE shocked the",
-            "Greek world, proving intelligence and stealth could outmaneuver brute force."
+            "You have found a village!",
+            "In the village you found a person who knew your family you will now live with them and work in the farm instead",
+            "The first children to escape a factory!",
+            "The escape at the Victorian London (1837 to 1901) coal factory,  ",
+            "Made history and motivated many more to escape the harsh conditions",
+            "You will now live happily ever after with your family!."
         ],
         "map": """
 ##############################################################################################################
-#                                                                                                           E#
-#===                                                                                                      ===#
-#             *                     *                         $                      *                       #
-#           ======                ======                    =====                  ======                    #
-#                                                                                                            #
-#      *                   *                      *                      *                                   #
-#    =====               =====                  =====                  =====                                 #
-#                                                                                                            #
-#@   ~~~     xxxxxxxxx    ~~~     xxxxxxxxxxx    ~~~     xxxxxxxxxxx    ~~~     xxxxxxxxxxxxxxxxx     ~~~    #
+#                                               *~~~~~~~~**                                               $ E#
+#===                                     ==============================                  ======           ===#
+#             *                     *                         *        ===========               =======     #
+#           ======                ======                    =====      *           ======                    #
+#                                                  ==============================               ============ #
+#      *                   *                                             *        ====                       #
+#    =====               =====                   =====             *    =====           ~~~~                 #
+#          =========================================================================================         #
+#@   ~~~     xxxx         ~~~          xxxxxx    ~~~     xxxxxxxxxxx    ~~~     xxxxxxxxxxxxxxxxx     ~~~    #
 ##############################################################################################################
 """
+
     }
 ]
 
